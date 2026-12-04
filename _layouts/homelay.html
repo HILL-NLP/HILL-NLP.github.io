@@ -2,11 +2,13 @@
 layout: default
 ---
 
-  <div id="homeid" class="col-sm-8">
-        <h1>Welcome to the Allan Lab</h1>
+  <div id="homeid" class="{% if site.data.news %}col-sm-8{% else %}col-sm-12{% endif %}">
+	<h1>Welcome to the HILL Lab</h1>
 
 	{{ content }}
   </div>
-  <div id="newsid" class="col-sm-4" >
+  {% if site.data.news %}
+  <div id="newsid" class="col-sm-4">
 	{% include news.html %}
   </div>
+  {% endif %}

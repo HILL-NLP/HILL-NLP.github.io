@@ -7,18 +7,17 @@
 		<span class="icon-bar"></span>
 		<span class="icon-bar"></span>
 	  </button>
-	
-    <a class="navbar-brand" href="{{ site.url }}{{ site.baseurl }}/">Allan Lab @ Leiden &rarr; University of Munich (LMU)</a>
+	  <a class="navbar-brand" href="{{ site.baseurl }}/">HILL Lab @ Texas State University</a>
 	</div>
 	<div class="collapse navbar-collapse" id="navbar-collapse-1">
 	  <ul class="nav navbar-nav navbar-right">
-		<li><a href="{{ site.url }}{{ site.baseurl }}/">Home</a></li>
-		<li><a href="{{ site.url }}{{ site.baseurl }}/team">Team</a></li>
-		<li><a href="{{ site.url }}{{ site.baseurl }}/vacancies">Vacancies</a></li>
-		<li><a href="{{ site.url }}{{ site.baseurl }}/publications">Publications</a></li>
-		<li><a href="{{ site.url }}{{ site.baseurl }}/research">Research</a></li>
-		<li><a href="{{ site.url }}{{ site.baseurl }}/teaching">Teaching</a></li>
-	<!-- li><a href="{{ site.url }}{{ site.baseurl }}/pictures">(Pics)</a></li> -->	
+		<li><a href="{{ site.baseurl }}/">Home</a></li>
+		<li><a href="{{ site.baseurl }}/people/">People</a></li>
+		<li><a href="{{ site.baseurl }}/research/">Research</a></li>
+		<li><a href="{{ site.baseurl }}/publications/">Publications</a></li>
+		{% if site.data.news %}<li><a href="{{ site.baseurl }}/news/">News</a></li>{% endif %}
+		<li><a href="{{ site.baseurl }}/join/">Join Us</a></li>
+		<li><a href="{{ site.baseurl }}/contact/">Contact</a></li>
 	  </ul>
 	</div>
   </div>

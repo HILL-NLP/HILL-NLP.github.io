@@ -1,0 +1,16 @@
+{% comment %} One person card. Pass: person, photo ("yes" to show) {% endcomment %}
+<div class="col-sm-6 clearfix">
+  {% if include.photo %}
+  <img src="{{ site.baseurl }}/images/teampic/{% if include.person.photo %}{{ include.person.photo }}{% else %}placeholder.png{% endif %}" class="img-responsive" width="25%" style="float: left" alt="{{ include.person.name }}" />
+  {% endif %}
+  <h4>{% if include.person.website %}<a href="{{ include.person.website }}">{{ include.person.name }}</a>{% else %}{{ include.person.name }}{% endif %}</h4>
+  <i>{{ include.person.info }}{% if include.person.duration %}<br>{{ include.person.duration }}{% endif %}</i>
+  {% if include.person.email %}<br><a href="mailto:{{ include.person.email }}">{{ include.person.email }}</a>{% endif %}
+  {% if include.person.education %}
+  <ul style="overflow: hidden">
+  {% for item in include.person.education %}
+    <li>{{ item | markdownify | remove: '<p>' | remove: '</p>' }}</li>
+  {% endfor %}
+  </ul>
+  {% endif %}
+</div>

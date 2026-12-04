@@ -1,0 +1,11 @@
+# Same fields as team_members.yml
+- name: Muhammad Hammad Mobin
+  photo:
+  info: PhD student, Computer Science &middot; Doctoral Research Assistant
+  email: har98@txstate.edu
+  website:
+  education:
+    - "Research: LLM safety, machine-generated text detection, machine translation for healthcare"
+    - "MS thesis: *SAFE — Suspicious vs. Authentic Feedback Evaluation for Detecting LLM-Generated Reviews on E-Commerce Platforms*"
+    - MS Computer Science, Texas State University
+    - BS, FAST National University, Karachi

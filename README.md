@@ -1,11 +1,38 @@
-# Allan Lab Website
+# HILL Lab website
 
-This is the website of our academic research group at Leiden University.
+Website of the Human Interaction in Language and Learning (HILL) Lab at Texas State University,
+published at <https://hill-nlp.github.io>.
 
-This website is powered by Jekyll and some Bootstrap, Bootwatch. We tried to make it simple yet adaptable, so that it is easy for you to use it as a template. Plese feel free to copy and modify for your own purposes.  You don't have to link to us or mention us (but of course we appreciate it).
+Built with Jekyll and Bootstrap, adapted from the [Allan Lab template](https://github.com/mpa139/allanlab)
+(MIT License).
 
-Go to *aboutwebsite.md*  to learn how to copy and modidy this page for your purpose. 
+## Editing content
 
+Most updates only need the plain-text data files in `_data/`:
 
-Copyright Allan Lab. Code released under the MIT License.
+| What | File |
+|---|---|
+| News (home page sidebar + /news/) | `_data/news.yml` — newest first |
+| Director | `_data/team_members.yml` |
+| PhD / MS / undergrad students | `_data/phd_students.yml`, `_data/ms_students.yml`, `_data/undergrads.yml` |
+| Alumni | `_data/alumni.yml` |
+| Publications | `_data/publist.yml` — `highlight: 1` features a paper |
 
+Photos go in `images/teampic/` (set `photo: name.jpg`; leave blank for a placeholder).
+Paper images go in `images/pubpic/`.
+
+Page text lives in `_pages/` (home, research, join, contact). The navigation bar is
+`_includes/header.html`, the footer is `_includes/footer.html`, and colors are set at the
+top of `css/main.scss`.
+
+YAML is strict about indentation: copy an existing entry and keep the spacing identical.
+
+## Building locally
+
+```bash
+bundle install
+bundle exec jekyll serve
+# open http://localhost:4000
+```
+
+GitHub Pages rebuilds the site automatically on every push to the default branch.
