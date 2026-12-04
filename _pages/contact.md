@@ -14,6 +14,6 @@ Texas State University<br />
 San Marcos, TX 78666
 
 **Director:** Dr. Veronica Perez-Rosas<br />
-**Email:** [veronica.perezrosas@txstate.edu](mailto:veronica.perezrosas@txstate.edu)
+**Email:** [vperezr@txstate.edu](mailto:vperezr@txstate.edu)
 
 For prospective students, please see the [Join Us]({{ site.baseurl }}/join/) page before reaching out.
